@@ -1,15 +1,15 @@
 {
   "source": "FABRICA21-04-24.xlsx (sincronização Excel no Windows)",
-  "updated_at": "2026-12-02T05:36:52-04:00",
+  "updated_at": "2026-12-21T06:27:18-04:00",
   "distribution": {
-    "date": "2026-11-20",
-    "heads": 11191,
-    "pasture": 6209,
-    "recria": 3261,
-    "engorda": 1721,
+    "date": "2026-12-06",
+    "heads": 11238,
+    "pasture": 11238,
+    "recria": 0,
+    "engorda": 0,
     "other": 0,
     "status": "aggregate_unreconciled",
-    "rows_latest_date": 321
+    "rows_latest_date": 332
   },
   "consumption_30d": {
     "from": "2026-10-25",
@@ -167,8 +167,8 @@
         "DDG 30%",
         46740.0,
         10847917.0,
-        11009863.57,
-        -115206.57,
+        11207908.48,
+        -313251.48,
         10894657.0,
         0.0
       ],
@@ -212,8 +212,8 @@
         "MILHO GRAO",
         600000.0,
         22851894.8,
-        22125427.18,
-        1326467.62,
+        22298404.13,
+        1153490.67,
         22851894.8,
         600000.0
       ],
@@ -428,8 +428,8 @@
         "TORTA DE ALGODAO",
         0.0,
         3866690.0,
-        3861778.66,
-        4911.34,
+        3925331.54,
+        -58641.54,
         3866690.0,
         0.0
       ]
@@ -458,7 +458,8 @@
       "MISTURA MINERAL RECRIA RECEPCAO",
       "SORGO RE-HIDRATADO",
       "MISTURA MINERAL CONF FINAL - #06",
-      "MISTURA MINERAL RECRIA - #04"
+      "MISTURA MINERAL RECRIA - #04",
+      "TORTA DE ALGODAO"
     ],
     "warning": "Estoque teórico, não inventário físico. Negativos exigem conciliação de entradas, fabricação própria e ajustes."
   },
@@ -518,9 +519,9 @@
   },
   "excel_sync_status": {
     "mode": "local_windows",
-    "time": "2026-12-02T05:36:52-04:00",
-    "source_file_modified": "2026-11-24T14:36:09-04:00",
-    "source_file_size": 310955817,
+    "time": "2026-12-21T06:27:18-04:00",
+    "source_file_modified": "2026-12-07T10:19:09-04:00",
+    "source_file_size": 313633601,
     "updated_modules": [
       "distribution",
       "consumption_30d",
