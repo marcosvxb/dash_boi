@@ -1,6 +1,6 @@
 {
   "source": "FABRICA21-04-24.xlsx (sincronização Excel no Windows)",
-  "updated_at": "2026-12-21T06:27:18-04:00",
+  "updated_at": "2026-12-24T05:36:47-04:00",
   "distribution": {
     "date": "2026-12-06",
     "heads": 11238,
@@ -519,7 +519,7 @@
   },
   "excel_sync_status": {
     "mode": "local_windows",
-    "time": "2026-12-21T06:27:18-04:00",
+    "time": "2026-12-24T05:36:47-04:00",
     "source_file_modified": "2026-12-07T10:19:09-04:00",
     "source_file_size": 313633601,
     "updated_modules": [
